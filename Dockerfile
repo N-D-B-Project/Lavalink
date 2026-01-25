@@ -1,6 +1,6 @@
-FROM ghcr.io/lavalink-devs/lavalink:4.0.8-alpine
+FROM ghcr.io/lavalink-devs/lavalink:4.1.2-distroless
 
 COPY application.yml /opt/Lavalink/application.yml
 COPY plugins/ /opt/Lavalink/plugins/
 
-USER lavalink
+USER 65534:65534
