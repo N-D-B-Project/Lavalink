@@ -18,9 +18,9 @@ plugins:
     # Clients are queried in the order they are given (so the first client is queried first and so on...)
     clients:
       - MUSIC
+      - IOS
       - ANDROID_VR
       - WEB
-      - WEBEMBEDDED 
 
   lavasrc:
     providers: # Custom providers for track loading. This is the default
@@ -133,7 +133,7 @@ lavalink:
     - dependency: "com.github.topi314.lavasrc:lavasrc-plugin:4.8.3"
     - dependency: "com.dunctebot:skybot-lavalink-plugin:1.7.2"
     - dependency: "com.github.topi314.sponsorblock:sponsorblock-plugin:3.0.1"
-    - dependency: "dev.lavalink.youtube:youtube-plugin:1.18.2"
+    - dependency: "dev.lavalink.youtube:youtube-plugin:2.0.0-rc.1"
 
   server:
     sources:
